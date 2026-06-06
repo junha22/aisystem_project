@@ -1,0 +1,14 @@
+
+--- Inspecting c:\Users\82103\OneDrive\바탕 화면\프로젝트\aiSystemPro\lgbm_full_1시간뒤_정답_y_.pkl ---
+Model Type: <class 'lightgbm.basic.Booster'>
+Model is a raw LightGBM Booster.
+Feature Names: ['충전기개수', '현재상태', '1시간전', '유형', '시도', '시군구', '충전기구분', '공휴일', '기온', '강수량', '지역_전기차수', '지역_충전기수', '충전기당_경쟁률', 'hour', 'dayofweek', 'is_weekend', 'is_daytime', 'lag_1h', 'lag_2h', 'lag_24h', 'station_target_mean', 'station_hour_mean']
+Feature Importances: [235 231  69  24   8 781 120  82 138  26   0   0   2  79  23   1  25  79
+  48  76 122 591]
+
+--- Inspecting c:\Users\82103\OneDrive\바탕 화면\프로젝트\aiSystemPro\lgbm_full_2시간뒤_정답_y_.pkl ---
+Model Type: <class 'lightgbm.basic.Booster'>
+Model is a raw LightGBM Booster.
+Feature Names: ['충전기개수', '현재상태', '1시간전', '유형', '시도', '시군구', '충전기구분', '공휴일', '기온', '강수량', '지역_전기차수', '지역_충전기수', '충전기당_경쟁률', 'hour', 'dayofweek', 'is_weekend', 'is_daytime', 'lag_1h', 'lag_2h', 'lag_24h', 'station_target_mean', 'station_hour_mean']
+Feature Importances: [245  95 102  37  17 874 127  92 154  22   4   0   2 102  25   1  16 281
+  25  67 142 660]
